@@ -4,9 +4,11 @@ module SolidusGraphqlApi
   module Types
     module Base
       class RelayNode < Base::Object
-        implements GraphQL::Types::Relay::Node
+        description "Base object with a stable database ID."
 
-        global_id_field :id
+        field :id, ID,
+              null: false,
+              description: "Database ID."
       end
     end
   end
