@@ -3,6 +3,7 @@
 require 'graphql'
 require 'batch-loader'
 
+require 'solidus_graphql_api/graphql_compatibility'
 require 'solidus_graphql_api/version'
 require 'solidus_graphql_api/engine'
 require 'solidus_graphql_api/configuration'
